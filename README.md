@@ -14,8 +14,9 @@ adb install app/build/outputs/apk/release/app-release.apk
 
 ## Controls
 
-- **Left half:** floating stick. Touch anywhere and drag: up/down walks, left/right turns. Also moves through menus.
-- **Right edge buttons:** ESC (menu), ENTER (menu select), WPN (next weapon), USE (doors/switches), FIRE.
+- **Left half:** floating stick, drawn where you touch. Drag up/down to walk, left/right to turn; it also moves through menus.
+- **Right half:** drag to turn smoothly. A quick tap confirms menus and messages (also "press Y") and skips screens.
+- **Buttons (right edge):** ESC (menu), WPN (next weapon), USE (doors/switches), FIRE. They light up while held.
 - **Back button:** ESC.
 
 Config and savegames live in the app's private data directory.
